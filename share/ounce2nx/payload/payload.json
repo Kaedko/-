@@ -1,0 +1,13 @@
+{
+ "owner": "traumzip",
+ "repo": "Ounce2NX",
+ "ref": "v0.1.5",
+ "commit": "472bae88f3b8a8c6c92d10a22a0254917e63c1ae",
+ "python": "cpython-3.12.16+20261026",
+ "source": "source.zip",
+ "source_sha256": "b5311510960556fce7b79a6b58911a4a7edcb46a3256a992f38986162ffa86e9",
+ "toolkit": "ounce2nx-toolkit-windows-x86_64.zip",
+ "toolkit_sha256": "2a6eb0a05305246a2a311478013fab82091ca33311ff6db07b9a177e1b2c6f80",
+ "hacbrewpack_source": "hacbrewpack-source-1a5f378c1b57.zip",
+ "hacbrewpack_source_sha256": "44b959e351e3bc03e04548b635358a82a87a2f738d1e634f55afafdf490e4fdb"
+}
